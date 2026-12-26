@@ -146,5 +146,6 @@ NepTune is licensed under the **GNU General Public License v3.0 (GPLv3)**. See t
 
 <p align="center">
   <img src="docs/wave-loop.webp" alt="" width="100%">
+
 </p>
 
